@@ -1,0 +1,20 @@
+body {background-color: LightCyan;}
+
+.beet-content 
+{display: flex;
+align-items: flex-start;
+gap: 20px;
+margin-bottom: 30px;}
+
+.beet-info {
+display: flex;
+flex-direction: column;}
+
+.beet-content img {
+width: 250px;
+height: 200px; 
+min-width: 250px;
+object-fit: cover;
+display: block;
+border-radius: 8px;}
+
